@@ -45,13 +45,13 @@ header .wrap{display:flex;align-items:center;gap:24px;min-height:84px}
 header nav{display:flex;gap:22px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .lang{min-height:44px;padding:4px 14px;border:1.5px solid #17402a80;border-radius:6px;background:none;cursor:pointer}
 header .btn{min-height:44px;padding:4px 18px}
-@media(max-width:900px){.brand img{height:54px;margin-block:6px}header .wrap{min-height:66px}header nav{display:none}header .wrap{gap:10px}}
+@media(max-width:1080px){.brand img{height:54px;margin-block:6px}header .wrap{min-height:66px}header nav{display:none}header .wrap{gap:10px}}
 @media(max-width:480px){header .btn{display:none}.brand{font-size:19px}}
 </style>
 <div class="draft" data-en="Draft preview, awaiting the resort&#39;s approval.">খসড়া প্রিভিউ, রিসোর্টের অনুমোদনের অপেক্ষায়।</div>
 <header><div class="wrap">
 <a class="brand" href="#top"><img src="images/logo-small.png" alt=""><span>Ambassador<small>Resort &amp; Agro PLC</small></span></a>
-<nav id="nav" aria-label="মূল মেনু"><a href="#stay" data-en="Cottages">কটেজ</a><a href="#grounds" data-en="Grounds">প্রাঙ্গণ</a><a href="#plan" data-en="Plan a visit">আয়োজন</a><a href="#agro" data-en="Agro">অ্যাগ্রো</a><a href="#share" data-en="Shares">শেয়ার</a><a href="#way" data-en="Getting here">পথ</a></nav>
+<nav id="nav" aria-label="মূল মেনু"><a href="#stay" data-en="Cottages">কটেজ</a><a href="#grounds" data-en="Grounds">প্রাঙ্গণ</a><a href="#plan" data-en="Plan a visit">আয়োজন</a><a href="#agro" data-en="Agro">অ্যাগ্রো</a><a href="#project" data-en="Progress">উন্নয়ন</a><a href="#share" data-en="Shares">শেয়ার</a><a href="#way" data-en="Getting here">পথ</a></nav>
 <button class="lang" id="lang" type="button" lang="en">English</button>
 <a class="btn" href="#book" data-en="Request a booking">বুকিং অনুরোধ</a>
 <button class="burger" id="burger" type="button" aria-label="মেনু" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
@@ -80,7 +80,7 @@ header .btn{min-height:44px;padding:4px 18px}
 .burger{display:none;width:46px;height:46px;border:0;background:none;padding:11px 9px;cursor:pointer;flex-direction:column;justify-content:space-between}.burger i{display:block;height:3px;border-radius:2px;background:#17402a;transition:transform .25s,opacity .2s}
 .burger[aria-expanded=true] i:nth-child(1){transform:translateY(10.5px) rotate(45deg)}.burger[aria-expanded=true] i:nth-child(2){opacity:0}.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-10.5px) rotate(-45deg)}
 .bar{display:none}
-@media(max-width:900px){
+@media(max-width:1080px){
 .burger{display:flex}
 header nav.open{display:grid;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:3px solid #b99f63;padding:6px 20px 14px;gap:0;box-shadow:0 18px 30px #0a241840;max-height:calc(100svh - 90px);overflow:auto}
 header nav.open a{padding:13px 4px;font-size:20px;font-weight:600;border-bottom:1px solid #dfe6d8}header nav.open a:last-child{border:0}
@@ -110,6 +110,21 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 </section>
 
 <style>
+.about{padding-block:clamp(52px,7vw,92px)}
+.about .wrap{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(28px,5vw,72px)}
+.about p{margin-top:16px}.motto{font-size:clamp(22px,2.4vw,28px);font-weight:700;font-stretch:88%;line-height:1.35;color:#80662c}
+.goals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 36px}.goals li{border-top:2px solid var(--leaf);padding:14px 0 22px}.goals b{display:block;font-size:21px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.goals{gap:0 18px}.goals b{font-size:19px}.goals li{font-size:16px}}
+</style>
+<section class="about" id="about"><div class="wrap">
+<div><h2 data-en="Built by many hands">সবাই মিলে গড়া একটি প্রতিষ্ঠান</h2>
+<p class="motto" data-en="“Work together, and win or lose there is no shame.”">“দশে মিলি করি কাজ, হারি-জিতি নাহি লাজ”</p>
+<p data-en="Deepali Resort 1 is now registered to us and, by joint decision, carries a new name: Ambassador Resort &amp; Agro PLC. It is no one person&#39;s business. 355 members own and run it together.">দীপালী রিসোর্ট-১-এর রেজিস্ট্রি সম্পন্ন হয়েছে, আর সবার সম্মতিতে এর নতুন নাম Ambassador Resort &amp; Agro PLC। এটি কোনো একজনের ব্যবসা নয়, ৩৫৫ জন সদস্যের সম্মিলিত উদ্যোগ।</p>
+<p data-en="Incorporated on 9 April 2026 under the Companies Act 1994. RJSC certificate no. C-209394/2026.">কোম্পানি আইন ১৯৯৪ অনুযায়ী ৯ এপ্রিল ২০২৬ তারিখে নিবন্ধিত। RJSC সনদ নম্বর <span style="white-space:nowrap">C-209394/2026</span>।</p></div>
+<ul class="goals" id="goals"></ul>
+</div></section>
+
+<style>
 .stay{background:var(--roof);color:#fff;background-image:repeating-linear-gradient(90deg,#0000 0 22px,#0000001a 22px 30px,#ffffff14 30px 34px)}
 .stay .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,8vw,104px)}
 .stay p{margin-top:18px}.stay .pic{border-radius:6px;overflow:hidden;background:#bfe4f3;line-height:0}.stay .pic img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
@@ -137,7 +152,7 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 .shots span{position:absolute;left:0;bottom:0;background:var(--leaf);color:#fff;font-size:16px;line-height:1.4;padding:6px 14px;border-radius:0 6px 0 0}
 .shots button:nth-child(1){grid-column:span 8}.shots button:nth-child(2){grid-column:span 4}
 .shots button:nth-child(3),.shots button:nth-child(4){grid-column:span 6;height:clamp(200px,21vw,270px)}.shots button:nth-child(5){grid-column:span 5}.shots button:nth-child(6){grid-column:span 7}
-.fac{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.fac{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 32px}
 .fac li{border-top:2px solid var(--leaf);padding:14px 0 20px}.fac b{display:block;font-size:20px}
 @media(max-width:760px){.shots{grid-template-rows:none}.shots button:nth-child(n){grid-column:1/-1;aspect-ratio:4/3}.shots button:nth-child(2){aspect-ratio:4/5}.shots button:nth-child(3),.shots button:nth-child(4){aspect-ratio:2.3;height:auto}.fac{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}}
 dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{background:#06170fe6}
@@ -155,7 +170,7 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 <button type="button"><img src="images/pool-sunset.jpg" loading="lazy" alt=""><span data-en="Sunset by the pool">পুলের ধারে সূর্যাস্ত</span></button>
 </div>
 <ul class="fac" id="fac"></ul>
-<div class="park"><div><h3 data-en="Children&#39;s park and adventure">শিশু পার্ক ও অ্যাডভেঞ্চার</h3><p data-en="The park design has 12 things to do. Ask which are open on your date.">পার্কের নকশায় আছে ১২টি আয়োজন। আপনার তারিখে কোনগুলো চালু, জেনে নিন।</p><ol id="park"></ol></div><img src="images/kids-park-plan.jpg" loading="lazy" alt="শিশু পার্কের নকশা"></div>
+<div class="park"><div><h3 data-en="Children&#39;s park and adventure">শিশু পার্ক ও অ্যাডভেঞ্চার</h3><p data-en="The park is being built. Its design has 12 things to do. Ask which are open on your date.">পার্কের কাজ চলছে। নকশায় আছে ১২টি আয়োজন। আপনার তারিখে কোনগুলো চালু, জেনে নিন।</p><ol id="park"></ol></div><img src="images/kids-park-plan.jpg" loading="lazy" alt="শিশু পার্কের নকশা"></div>
 </div>
 <dialog id="big"><img id="bimg" alt=""><div><span id="bcap"></span><button class="btn" id="bx" type="button" data-en="Close">বন্ধ করুন</button></div></dialog>
 </section>
@@ -176,7 +191,7 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 <style>
 .agro{background:var(--leaf);color:#fff;padding-block:clamp(56px,8vw,100px)}
 .agro .top{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-items:end;margin-bottom:38px}
-.cal{display:grid;gap:10px}
+.cal{display:grid;gap:10px}.farm{list-style:none;margin:0 0 48px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}.farm li{border-top:2px solid #b99f63;padding:14px 0}.farm b{display:block;font-size:24px;font-stretch:88%}.ch{margin-bottom:18px}@media(max-width:640px){.farm{grid-template-columns:minmax(0,1fr);margin-bottom:34px}}
 .crop,.mons{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center}
 .crop b{font-weight:600}.mbar{display:grid;grid-template-columns:repeat(12,1fr);gap:3px}
 .mbar i{height:34px;background:#ffffff14;border-radius:3px}.mbar i.on{background:var(--k)}
@@ -186,10 +201,44 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 </style>
 <svg class="jhalor" style="--c:#fff;background:var(--leaf);margin:0 0 -1px;position:relative;z-index:1" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <section class="agro" id="agro"><div class="wrap">
-<div class="top"><h2 data-en="What the season brings">কোন মৌসুমে কী পাবেন</h2>
-<p data-en="A fruit orchard and a modern agro farm are being built alongside the resort. Here is what Gazipur grows through the year, so you can choose when to come.">রিসোর্টের সঙ্গে গড়ে উঠছে ফলের বাগান ও আধুনিক এগ্রো ফার্ম। গাজীপুর অঞ্চলে সারা বছর কী ফলে, দেখে ঠিক করুন কখন আসবেন।</p></div>
+<div class="top"><h2 data-en="The farm beside the resort">রিসোর্টের পাশে খামার</h2>
+<p data-en="Fish, cattle and goat farms are planned alongside the resort, to give members produce at a lower price and local people work.">রিসোর্টের সঙ্গে মাছ, গরু ও ছাগলের খামার গড়ার পরিকল্পনা আছে। লক্ষ্য, সদস্যদের জন্য কম মূল্যে খামারের পণ্য আর স্থানীয় মানুষের কাজ।</p></div>
+<ul class="farm" id="farm"></ul>
+<h3 class="ch" data-en="What Gazipur grows through the year">গাজীপুরে কোন মৌসুমে কী ফলে</h3>
 <div class="cal" id="cal"></div>
 <p class="src" data-en="Usual seasons for the region, not a list of the resort's own produce. Ask what is available on your date.">এগুলো অঞ্চলের সাধারণ মৌসুম, রিসোর্টের নিজস্ব উৎপাদনের তালিকা নয়। আপনার তারিখে কী আছে, ফোনে জেনে নিন।</p>
+</div></section>
+
+<style>
+.project{background:var(--mist);padding-block:clamp(56px,8vw,104px)}
+.project .lead{margin:14px 0 28px}
+.steps2{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.steps2 li{background:#fff;border-radius:6px;padding:16px 20px;display:flex;align-items:center;gap:16px;font-weight:600;font-size:18px;line-height:1.4}
+.steps2 i{font-style:normal;flex:none;width:84px;text-align:center;border-radius:5px;padding:4px 0;font-size:16px;color:#fff;background:var(--leaf)}.steps2 .go i{background:#ffc83d;color:#2b2100}
+.designs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:18px}
+.designs button{position:relative;grid-column:span 2;aspect-ratio:16/9.6;padding:0;border:0;border-radius:6px;overflow:hidden;background:var(--leaf);cursor:zoom-in;line-height:0}.designs button:nth-child(-n+2){grid-column:span 3}
+.designs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.designs span{position:absolute;left:0;bottom:0;background:var(--leaf);color:#fff;font-size:16px;line-height:1.4;padding:6px 14px;border-radius:0 6px 0 0}
+.project .note{margin-top:14px;font-size:16px;color:#3d5a48}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(28px,5vw,72px);margin-top:44px;padding-top:28px;border-top:2px solid var(--leaf)}.next p{margin-top:8px}
+@media(max-width:760px){.steps2,.next{grid-template-columns:minmax(0,1fr)}.steps2 li{font-size:17px;padding:12px 14px;gap:12px}
+.designs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-inline:18px;scrollbar-width:none}.designs::-webkit-scrollbar{display:none}.designs button:nth-child(n){flex:0 0 86%;scroll-snap-align:start}}
+</style>
+<section class="project" id="project"><div class="wrap">
+<h2 data-en="The plan is taking shape">স্বপ্ন এখন বাস্তবের পথে</h2>
+<p class="lead" data-en="What is finished and what is being built.">কোন কাজ শেষ, কোনটা চলছে, এক নজরে।</p>
+<ul class="steps2" id="status"></ul>
+<h3 data-en="How the new buildings will look">নতুন ভবনগুলো যেমন হবে</h3>
+<div class="designs" id="designs">
+<button type="button"><img src="images/design/cottage-dual.jpg" loading="lazy" alt=""><span data-en="Dual cottage, design">ডুয়াল কটেজের নকশা</span></button>
+<button type="button"><img src="images/design/cottage-single.jpg" loading="lazy" alt=""><span data-en="Single cottages, design">সিঙ্গেল কটেজের নকশা</span></button>
+<button type="button"><img src="images/design/pool-side.jpg" loading="lazy" alt=""><span data-en="Swimming pool, design">সুইমিং পুলের নকশা</span></button>
+<button type="button"><img src="images/design/pool-front.jpg" loading="lazy" alt=""><span data-en="Pool building, design">পুল ও সংলগ্ন ভবনের নকশা</span></button>
+<button type="button"><img src="images/design/gate-house.jpg" loading="lazy" alt=""><span data-en="Gate house, design">গেট হাউসের নকশা</span></button>
+</div>
+<p class="note" data-en="These are design images, not finished buildings. Architecture: Venna Architects, Dhaka.">এগুলো নকশার ছবি, তৈরি হয়ে যাওয়া ভবনের নয়। স্থাপত্য নকশা: Venna Architects, Dhaka।</p>
+<div class="next"><div><h3 data-en="Towards 50 to 100 bigha">লক্ষ্য ৫০ থেকে ১০০ বিঘা</h3><p data-en="More land will be added step by step, to bring farming, fisheries, recreation and tourism together in one place.">ধাপে ধাপে আরও জমি নিয়ে এগ্রো ফার্মিং, ফিশারিজ, বিনোদন ও পর্যটন এক আঙিনায় আনার পরিকল্পনা, ইনশাআল্লাহ।</p></div>
+<div><h3 data-en="A home for senior citizens">সিনিয়র সিটিজেন পুনর্বাসন কেন্দ্র</h3><p data-en="Also planned: a quiet, safe place among the trees where older people can live with care, respect and company.">আরেকটি পরিকল্পনা: সবুজে ঘেরা নিরাপদ আবাস, যেখানে প্রবীণেরা যত্ন, সম্মান আর সমবয়সীদের সঙ্গ পাবেন।</p></div></div>
 </div></section>
 
 <style>
@@ -222,7 +271,7 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 </style>
 <section class="share" id="share"><div class="wrap">
 <h2 data-en="Holiday at a resort you own">ছুটি কাটান নিজের রিসোর্টে</h2>
-<p class="lead" data-en="Resort shares are on sale. Join as a shareholder or a director.">রিসোর্টের শেয়ার বিক্রি চলছে। শেয়ারহোল্ডার বা পরিচালক হিসেবে যুক্ত হোন।</p>
+<p class="lead" data-en="A limited number of resort shares are on sale. Members of the Chattogram Samiti who share our honest, positive outlook are invited.">রিসোর্টের শেয়ার বিক্রি চলছে, সীমিত সংখ্যক শেয়ার বাকি। সৎ ও ইতিবাচক মানসিকতার চট্টগ্রাম সমিতির সদস্যদের আমন্ত্রণ।</p>
 <div class="facts" id="facts"></div>
 <div class="tiers">
 <div><span data-en="Shareholder, per share">শেয়ারহোল্ডার, প্রতি শেয়ার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><p data-en="Free stay every year: 2 nights, 3 days">প্রতি বছর ফ্রি থাকা: ২ রাত ৩ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><img src="images/room.jpg" loading="lazy" alt="কাঠের ছাদওয়ালা রুম"></div>
@@ -276,7 +325,7 @@ input,select,textarea{width:100%;min-height:50px;padding:10px 12px;border:1.5px 
 details{border-top:1px solid #b9cabf;padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:32px}details p{padding-top:6px}.faq{margin-top:30px}
 @media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--leaf);color:#fff;padding:20px 0 40px}
-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top:36px}footer h2{font-size:34px;margin-bottom:8px}.fl{display:flex;gap:26px;align-items:center}.fl img{width:150px;flex:none}@media(max-width:480px){.fl{display:block}.fl img{margin-bottom:14px}}footer h3{font-size:18px;margin-bottom:6px}footer a{overflow-wrap:anywhere}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top:36px}footer .close{display:block;padding-top:26px;font-size:clamp(20px,2.4vw,28px);font-weight:700;font-stretch:88%;line-height:1.4;color:#e6d3a0;max-width:none}footer h2{font-size:34px;margin-bottom:8px}.fl{display:flex;gap:26px;align-items:center}.fl img{width:150px;flex:none}@media(max-width:480px){.fl{display:block}.fl img{margin-bottom:14px}}footer h3{font-size:18px;margin-bottom:6px}footer a{overflow-wrap:anywhere}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="book" id="book"><div class="wrap">
@@ -306,7 +355,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 </div></div></section>
 </main>
 <svg class="jhalor" style="--c:#fff;background:var(--leaf)" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
-<footer><div class="wrap">
+<footer><p class="wrap close" data-en="Come, let us build this project together, strengthen our bond and share in the country&#39;s progress.">আসুন সবাই মিলে প্রজেক্ট গড়ি, আমাদের বন্ধনকে সুদৃঢ় করি এবং দেশের অগ্রযাত্রায় শরীক হই।</p><div class="wrap">
 <div class="fl"><img src="images/logo.png" alt="Ambassador Resort and Agro PLC লোগো" loading="lazy"><div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura village, Pirojali Road, Hotapara, Gazipur">রিসোর্ট: কাথাচুড়া গ্রাম, পিরোজআলী রোড, হোতাপাড়া, গাজীপুর</p><p data-en="Dhaka office: Lucky Alliance, Block C, Bashundhara">ঢাকা অফিস: লাকি অ্যালায়েন্স, ব্লক সি, বসুন্ধরা</p><p data-en="RJSC registration C-209394/2026">RJSC নিবন্ধন <span style="white-space:nowrap">C-209394/2026</span></p></div></div>
 <div><h3 data-en="Contact">যোগাযোগ</h3><a href="tel:+8801875310325">+880 1875-310325</a><br><a href="mailto:ambassadorresort7@gmail.com">ambassadorresort7@gmail.com</a></div>
 <div><h3 data-en="Facebook">ফেসবুক</h3><a href="https://www.facebook.com/p/Ambassador-Resort-Agro-Plc-61582209110507/" target="_blank" rel="noopener" data-en="Page">পেজ</a><br><a href="https://www.facebook.com/groups/776078512008429/" target="_blank" rel="noopener" data-en="Community group">কমিউনিটি গ্রুপ</a></div>
@@ -340,21 +389,28 @@ const t=o=>o[L],num=s=>L==='bn'?String(s).replace(/\d/g,d=>'০১২৩৪৫�
 // প্রথম স্ক্রিনের স্লাইড। pos = মোবাইলে ছবির কোন অংশ দেখা যাবে; small = ছোট মাপের ছবি, শুধু মোবাইলে দেখায়
 const SLIDES=[
  {f:'bungalow',bn:'লাল চালের বাংলো',en:'The red-roofed bungalow',pos:'50% 100%'},
+ {f:'aerial-pool',bn:'ওপর থেকে রিসোর্ট',en:'The resort from above',pos:'66% 50%'},
  {f:'lawn-rose-garden',bn:'খোলা মাঠ',en:'The open lawn',pos:'78% 60%'},
  {f:'pool-day',bn:'সুইমিং পুল',en:'Swimming pool',pos:'62% 60%'},
  {f:'brick-cottage',bn:'ইটের কটেজ',en:'Brick cottage',pos:'22% 60%'},
+ {f:'palm-lawn',bn:'নারকেলগাছের সারি',en:'A row of palms',pos:'52% 50%',small:1},
  {f:'verandah-pine',bn:'পাইনতলার বারান্দা',en:'Verandah by the pine',pos:'50% 75%',small:1},
  {f:'pool-sunset',bn:'পুলের ধারে সূর্যাস্ত',en:'Sunset by the pool',pos:'20% 60%'}];
 const FAC=[
- {bn:'সুইমিং পুল',en:'Swimming pool',d:{bn:'পরিবার নিয়ে সাঁতার।',en:'A swim with the family.'}},
+ {bn:'সুইমিং পুল ও জাকুজি',en:'Swimming pool and jacuzzi',d:{bn:'বড়দের আর শিশুদের জন্য আলাদা পুল।',en:'Separate pools for adults and children.'}},
  {bn:'ফুলের বাগান',en:'Flower garden',d:{bn:'গাছপালায় ঘেরা হাঁটার পথ।',en:'Walking paths among trees and flowers.'}},
  {bn:'পুকুর ও নৌকা',en:'Pond and boat',d:{bn:'মাছ আর নৌকায় ঘোরা।',en:'Fish in the water and rides on it.'}},
- {bn:'সবুজ মাঠ',en:'Green field',d:{bn:'পিকনিক, খেলা ও অনুষ্ঠান।',en:'Picnics, games and events.'}},
+ {bn:'সবুজ মাঠ',en:'Green field',d:{bn:'পিকনিক, শিশুদের খেলা আর যেকোনো অনুষ্ঠান।',en:'Picnics, children\'s games and any kind of event.'}},
  {bn:'কটেজ ও রুম',en:'Cottages and rooms',d:{bn:'কোলাহল থেকে দূরে রাতযাপন।',en:'A night away from the noise.'}},
+ {bn:'ইনডোর ও আউটডোর গেম',en:'Indoor and outdoor games',d:{bn:'রোদে মাঠে, বৃষ্টিতে ঘরের ভেতর।',en:'On the lawn in the sun, inside when it rains.'}},
+ {bn:'নিরিবিলি পরিবেশ',en:'Peace and quiet',d:{bn:'পরিবারের জন্য নিরাপদ, কোলাহলমুক্ত।',en:'Safe for families and free of noise.'}},
  {bn:'মিটিং ও ক্যাটারিং',en:'Meetings and catering',d:{bn:'সভা, সেমিনার আর খাবারের আয়োজন।',en:'Meetings and seminars, with food arranged.'}}];
 const PARK=[['জিপলাইন','Zipline'],['কিডস জিপলাইন','Kids zipline'],['পোর্টেবল জিপলাইন','Portable zipline'],['ক্লাইম্বিং ওয়াল','Climbing wall'],['মিস্টেরিয়াস কেভ','Mysterious cave'],['বাউন্সিং প্লেটস','Bouncing plates'],['স্পিডি স্পিনার','Speedy spinner'],['স্পাইডার ওয়েব সুইং','Spider web swing'],['সি-স','See-saw'],['ক্লাইম্বিং ট্রি','Climbing tree'],['রিফ্লেক্সোলজি ওয়াক','Reflexology walk'],['বসার স্থান','Seating']];
+const GOALS=[['সম্মিলিত উদ্যোগ','A shared effort','সবার সম্মতি ও অংশগ্রহণে চলা প্রতিষ্ঠান।','Run with everyone\'s consent and participation.'],['সৎ ও হালাল পথ','Honest and halal','পারস্পরিক আস্থা ও সততার ওপর দাঁড়ানো।','Built on mutual trust and honesty.'],['কর্মসংস্থান','New jobs','নতুন কাজের সুযোগ, শক্ত স্থানীয় অর্থনীতি।','New work and a stronger local economy.'],['দেশের উন্নয়ন','National progress','অর্থনৈতিক ও সামাজিক উন্নয়নে ভূমিকা।','A part in economic and social development.']];
+const FARM=[['মৎস্য চাষ','Fish farming','পুকুরে পরিকল্পিত উপায়ে মাছ চাষ।','Planned fish farming in the ponds.'],['গরুর খামার','Cattle farm','দুধ ও মাংস উৎপাদনের জন্য গরু পালন।','Cattle raised for milk and meat.'],['ছাগলের খামার','Goat farm','উন্নত জাতের ছাগল পালন।','Goats of improved breeds.']];
+const STATUS=[[1,'দীপালী রিসোর্ট-১-এর রেজিস্ট্রি','Registration of Deepali Resort 1'],[1,'আরও কিছু জমি অধিগ্রহণ','Purchase of some additional land'],[0,'সাত তলা ভবনের নির্মাণকাজ','Construction of the seven-storey building'],[0,'শিশুদের পার্ক ও বিনোদন ব্যবস্থা','Children\'s park and recreation']];
 const TEAM=[['ডাঃ হাসমত আলী','Dr. Hasmat Ali','এক্সিকিউটিভ চেয়ারম্যান ও সিইও','Executive Chairman & CEO','01713-106183'],['ইঞ্জি. মোঃ জাহেদ মুরাদ','Eng. Md. Zahed Murad','কো-চেয়ারম্যান','Co-Chairman','01819-248233'],['মোহাম্মদ রেজাউল কাদের চৌধুরী রুমান','Mohammed Rezaul Quader Chowdhury Ruman','অতিরিক্ত ব্যবস্থাপনা পরিচালক','Additional Managing Director','01714-107799'],['মোঃ হাবিবুল আলম শিমুল','Md. Habibul Alam Shimul','পরিচালক, জনসংযোগ','Director, Public Relations','01758-966955']];
-const FACTS=[['৬.৫০','6.50','বিঘা চালু রিসোর্ট, জমি রেজিস্ট্রি করা','bigha running resort on registered land'],['৩৫৫','355','সদস্যের যৌথ প্রতিষ্ঠান','members own it together'],['৭','7','তলা নতুন ভবন নির্মাণাধীন','storey new building under construction'],['১০০','100','বিঘা পর্যন্ত বড় করার লক্ষ্য','bigha is the size it aims to reach']];
+const FACTS=[['৬.৫০','6.50','বিঘা চালু রিসোর্ট, জমি রেজিস্ট্রি করা','bigha running resort on registered land'],['৩৫৫','355','সদস্য: ১৭৯ পরিচালক ও ১৭৬ শেয়ারহোল্ডার','members: 179 directors and 176 shareholders'],['৭','7','তলা নতুন ভবন নির্মাণাধীন','storey new building under construction'],['৫০-১০০','50-100','বিঘা পর্যন্ত বড় করার লক্ষ্য','bigha is the size it aims to reach']];
 const STEPS=[['রিসোর্ট ঘুরে দেখুন, শর্ত পড়ুন','Visit the resort and read the terms'],['NID কপি, ছবি ও TIN সনদ দিন','Give an NID copy, photo and TIN certificate'],['কোম্পানির নামে চেক লিখুন','Write a cheque in the company\'s name'],['ব্যাংক এশিয়ায় জমা দিয়ে রসিদ নিন','Deposit it at Bank Asia and keep the receipt']];
 const PLANS=[
  {k:'day',bn:'দিনের পিকনিক',en:'Day picnic',d:{bn:'সকালে এসে সন্ধ্যায় ফেরা। মাঠ, পুল, পুকুর আর দুপুরের খাবার।',en:'Arrive in the morning, home by evening. Lawn, pool, pond and lunch.'}},
@@ -400,9 +456,11 @@ function draw(){
  const now=new Date().getMonth()+1,twelve=[...Array(12)].map((_,i)=>i+1);
  $('cal').innerHTML=`<div class="mons"><b>${L==='bn'?'মাস':'Month'}</b><div class="mbar">${twelve.map(m=>`<span class="${m===now?'now':''}">${MON[L][m-1]}</span>`).join('')}</div></div>`+
   CROPS.map(c=>`<div class="crop"><b>${t(c)}</b><div class="mbar" role="img" aria-label="${c.m.map(m=>MON[L][m-1]).join(', ')}" style="--k:${c.k}">${twelve.map(m=>`<i class="${c.m.includes(m)?'on':''}"></i>`).join('')}</div></div>`).join('');
- $('dist').innerHTML=`<div><b>${num('45')}</b><span>${L==='bn'?'কিমি মহাখালী থেকে':'km from Mohakhali'}</span></div><ol>${ROUTE[L].map(x=>`<li>${x}</li>`).join('')}</ol>`;
+ $('dist').innerHTML=`<div><b>${num('48.3')}</b><span>${L==='bn'?'কিমি মহাখালী থেকে, প্রায় ১ ঘণ্টা ৪৬ মিনিট। যানজটে সময় বেশি লাগতে পারে।':'km from Mohakhali, about 1 hr 46 min. Traffic can make it longer.'}</span></div><ol>${ROUTE[L].map(x=>`<li>${x}</li>`).join('')}</ol>`;
  const i=L==='bn'?0:1;
  $('perks').innerHTML=PERKS.map(p=>`<li>${t(p)}</li>`).join('');$('operks').innerHTML=`<li>${i?'50% off every stay beyond that':'এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়'}</li>`+$('perks').innerHTML;
+ $('goals').innerHTML=GOALS.map(f=>`<li><b>${f[i]}</b>${f[2+i]}</li>`).join('');$('farm').innerHTML=FARM.map(f=>`<li><b>${f[i]}</b>${f[2+i]}</li>`).join('');
+ $('status').innerHTML=STATUS.map(s=>`<li class="${s[0]?'':'go'}"><i>${s[0]?(i?'Done':'সম্পন্ন'):(i?'Ongoing':'চলমান')}</i>${s[1+i]}</li>`).join('');
  $('facts').innerHTML=FACTS.map(f=>`<div><b>${f[i]}</b>${f[2+i]}</div>`).join('');
  $('steps').innerHTML=STEPS.map(s=>`<li>${s[i]}</li>`).join('');$('park').innerHTML=PARK.map(s=>`<li>${s[i]}</li>`).join('');
  $('who').innerHTML=TEAM.map(m=>`<a href="tel:+88${m[4].replace('-','')}"><span>${m[i]}</span><small>${m[2+i]}</small><b>${m[4]}</b></a>`).join('');
@@ -428,7 +486,7 @@ $('burger').onclick=()=>menu(!$('nav').classList.contains('open'));
 $('nav').onclick=e=>{if(e.target.closest('a'))menu(false)};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
-$('shots').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('bimg').src=b.querySelector('img').src;$('bimg').alt=$('bcap').textContent=b.querySelector('span').textContent;$('big').showModal()};
+$('shots').onclick=$('designs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('bimg').src=b.querySelector('img').src;$('bimg').alt=$('bcap').textContent=b.querySelector('span').textContent;$('big').showModal()};
 $('bx').onclick=()=>$('big').close();$('big').onclick=e=>{if(e.target===$('big'))$('big').close()};
 $('lang').onclick=()=>{L=L==='bn'?'en':'bn';draw()};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(a){$('f-type').value=a.dataset.pick;$('done').hidden=true;$('form').hidden=false}});

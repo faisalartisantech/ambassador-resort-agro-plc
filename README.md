@@ -2,7 +2,7 @@
 
 Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in Bangla and English, with no build step.
 
-**Status: draft (v1.3.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
+**Status: draft (v1.4.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
 
 ## Files
 
@@ -19,6 +19,6 @@ Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in 
 
 ## Before the official launch
 
-1. Get permission for the photos, or replace them with the resort's own. The current ones come from public Google Maps and BD Places listings and belong to the people who took them.
+1. Get permission for the photos, or replace them with the resort's own. The current ones come from public Google Maps and BD Places listings (they belong to the people who took them) and from the resort's own leaflets and presentation. The images in `images/design/` are architectural designs by Venna Architects.
 2. Confirm the phone number, address, facilities and room rates with the resort.
 3. In `index.html`, remove the `robots` meta tag and the `<div class="draft">` bar.
