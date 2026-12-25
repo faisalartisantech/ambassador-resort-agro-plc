@@ -16,7 +16,7 @@
 <style>
 :root{color-scheme:light;--roof:#cf3a4a;--roofd:#a62838;--leaf:#0f3d2a;--grass:#6fae3c;--sky:#bfe4f3;--water:#2a9fc4;--ink:#10291e;--paper:#fff;--mist:#e9f5dc}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 "Anek Bangla","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-stretch:88%;font-weight:800;line-height:1.16;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.6vw,54px)}h3{font-size:24px}p{margin:0;max-width:62ch}
@@ -37,15 +37,15 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 
 <style>
 .draft{background:#ffc83d;color:#2b2100;text-align:center;font-size:14px;padding:5px 16px}
-header{position:sticky;top:0;z-index:20;background:var(--leaf);color:#fff}
-header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+header{position:sticky;top:0;z-index:20;background:#fff;color:#17402a;border-bottom:3px solid #b99f63}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:84px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-stretch:88%;font-weight:800;font-size:22px;line-height:1.1;margin-right:auto}
-.brand img{height:104px;width:auto;margin-block:6px -34px;filter:drop-shadow(0 3px 8px #0007)}
-.brand small{display:block;font-weight:500;font-size:14px;color:#cfe6bd}
+.brand img{height:70px;width:auto;margin-block:7px;flex:none}
+.brand small{display:block;font-weight:600;font-size:14px;color:#80662c}
 header nav{display:flex;gap:22px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.lang{min-height:44px;padding:4px 14px;border:1.5px solid #ffffff66;border-radius:6px;background:none;cursor:pointer}
+.lang{min-height:44px;padding:4px 14px;border:1.5px solid #17402a80;border-radius:6px;background:none;cursor:pointer}
 header .btn{min-height:44px;padding:4px 18px}
-@media(max-width:900px){.brand img{height:60px;margin-block:4px}header nav{display:none}header .wrap{gap:10px}}
+@media(max-width:900px){.brand img{height:54px;margin-block:6px}header .wrap{min-height:66px}header nav{display:none}header .wrap{gap:10px}}
 @media(max-width:480px){header .btn{display:none}.brand{font-size:19px}}
 </style>
 <div class="draft" data-en="Draft preview, awaiting the resort&#39;s approval.">খসড়া প্রিভিউ, রিসোর্টের অনুমোদনের অপেক্ষায়।</div>
@@ -57,7 +57,7 @@ header .btn{min-height:44px;padding:4px 18px}
 </div></header>
 
 <style>
-.hero{position:relative;isolation:isolate;background:var(--leaf);color:#fff;min-height:min(900px,calc(100svh - 98px));display:flex;align-items:flex-end;overflow:hidden}
+.hero{position:relative;isolation:isolate;background:var(--leaf);color:#fff;min-height:min(900px,calc(100svh - 120px));display:flex;align-items:flex-end;overflow:hidden}
 .hero .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 100%;opacity:0;transition:opacity .9s}.hero .ph.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:52% 0 0;z-index:-1;background:linear-gradient(#0a241800,#0a2418d9 58%,#0a2418ee)}
 .htext{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:end;padding-block:0 34px}
@@ -152,7 +152,7 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 .mbar i{height:34px;background:#ffffff14;border-radius:3px}.mbar i.on{background:var(--k)}
 .mons .mbar span{text-align:center;font-size:14px;line-height:1.3;padding:4px 0;border-radius:3px}.mons .now{background:#ffc83d;color:#2b2100;font-weight:700}
 .agro .src{margin-top:22px;font-size:15px;color:#cfe6bd}
-@media(max-width:760px){.agro .top{grid-template-columns:minmax(0,1fr)}.crop,.mons{grid-template-columns:minmax(0,1fr);gap:4px}.mbar i{height:24px}.mons{position:sticky;top:68px;background:var(--leaf);padding-block:4px}.mons .mbar span{font-size:13px}.mons>b{display:none}}
+@media(max-width:760px){.agro .top{grid-template-columns:minmax(0,1fr)}.crop,.mons{grid-template-columns:minmax(0,1fr);gap:4px}.mbar i{height:24px}.mons{position:sticky;top:69px;background:var(--leaf);padding-block:4px}.mons .mbar span{font-size:13px}.mons>b{display:none}}
 </style>
 <svg class="jhalor" style="--c:#fff;background:var(--leaf);margin:0 0 -1px;position:relative;z-index:1" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <section class="agro" id="agro"><div class="wrap">

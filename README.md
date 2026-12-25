@@ -2,7 +2,7 @@
 
 Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in Bangla and English, with no build step.
 
-**Status: draft (v1.2.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
+**Status: draft (v1.2.1).** The page shows a draft notice and is hidden from search engines until the resort approves it.
 
 ## Files
 
