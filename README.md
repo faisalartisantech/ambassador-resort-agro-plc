@@ -1,8 +1,8 @@
 # Ambassador Resort & Agro PLC
 
-Website for Ambassador Resort & Agro PLC, Kaliakair, Gazipur. One static page in Bangla and English, with no build step.
+Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in Bangla and English, with no build step.
 
-**Status: draft (v1.1.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
+**Status: draft (v1.2.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
 
 ## Files
 
@@ -14,6 +14,7 @@ Website for Ambassador Resort & Agro PLC, Kaliakair, Gazipur. One static page in
 - **Photo:** replace the file in `images/` and keep the same name.
 - **Text:** the Bangla text is in the HTML. The English version sits beside it in `data-en`.
 - **Phone and email:** search for `01875` and `ambassadorresort7` in `index.html`.
+- **Share popup:** it opens once per visit after 5 seconds. Change `POPUP_DELAY` in `index.html`, or replace `images/leaflet.jpg`.
 
 ## Before the official launch
 

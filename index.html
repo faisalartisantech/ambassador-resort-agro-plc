@@ -6,7 +6,7 @@
 <!-- খসড়া: প্রকাশের সময় নিচের robots লাইন এবং body-র .draft বারটি মুছে দিন -->
 <meta name="robots" content="noindex">
 <title>Ambassador Resort &amp; Agro PLC</title>
-<meta name="description" content="গাজীপুরের কালিয়াকৈরে লাল চালের কটেজ, পুকুর, সুইমিং পুল আর খোলা মাঠ। পিকনিক, রাতযাপন ও করপোরেট আয়োজন।">
+<meta name="description" content="গাজীপুরের হোতাপাড়ায় লাল চালের কটেজ, পুকুর, সুইমিং পুল আর খোলা মাঠ। পিকনিক, রাতযাপন ও করপোরেট আয়োজন।">
 <meta property="og:title" content="Ambassador Resort &amp; Agro PLC">
 <meta property="og:description" content="গাজীপুরে লাল চালের কটেজ, পুকুর, সুইমিং পুল আর খোলা মাঠ।">
 <meta property="og:image" content="https://ambassador-resort-agro-plc.vercel.app/images/bungalow.jpg">
@@ -51,7 +51,7 @@ header .btn{min-height:44px;padding:4px 18px}
 <div class="draft" data-en="Draft preview, awaiting the resort&#39;s approval.">খসড়া প্রিভিউ, রিসোর্টের অনুমোদনের অপেক্ষায়।</div>
 <header><div class="wrap">
 <a class="brand" href="#top"><img src="images/logo.png" alt=""><span>Ambassador<small>Resort &amp; Agro PLC</small></span></a>
-<nav aria-label="মূল মেনু"><a href="#stay" data-en="Cottages">কটেজ</a><a href="#grounds" data-en="Grounds">প্রাঙ্গণ</a><a href="#plan" data-en="Plan a visit">আয়োজন</a><a href="#agro" data-en="Agro">অ্যাগ্রো</a><a href="#way" data-en="Getting here">পথ</a></nav>
+<nav aria-label="মূল মেনু"><a href="#stay" data-en="Cottages">কটেজ</a><a href="#grounds" data-en="Grounds">প্রাঙ্গণ</a><a href="#plan" data-en="Plan a visit">আয়োজন</a><a href="#agro" data-en="Agro">অ্যাগ্রো</a><a href="#share" data-en="Shares">শেয়ার</a><a href="#way" data-en="Getting here">পথ</a></nav>
 <button class="lang" id="lang" type="button" lang="en">English</button>
 <a class="btn" href="#book" data-en="Request a booking">বুকিং অনুরোধ</a>
 </div></header>
@@ -74,7 +74,7 @@ header .btn{min-height:44px;padding:4px 18px}
 <img class="ph" src="images/pool-sunset.jpg" alt="সূর্যাস্তের সময় সুইমিং পুল">
 <div class="wrap htext">
 <h1 data-en="A red-roofed cottage and a whole day outdoors">লাল চালের কটেজ, আর সারা দিনের খোলা মাঠ</h1>
-<p data-en="Ambassador Resort &amp; Agro in Gazipur. Come for a picnic, stay the night, or bring the whole office.">গাজীপুরে অ্যাম্বাসেডর রিসোর্ট এন্ড এগ্রো। পিকনিকে আসুন, রাত কাটান, কিংবা পুরো অফিস নিয়ে আসুন।</p>
+<p data-en="Ambassador Resort &amp; Agro in Gazipur. Happy time with your family, close to nature and away from the noise.">গাজীপুরে অ্যাম্বাসেডর রিসোর্ট এন্ড এগ্রো। পরিবারের সঙ্গে আনন্দময় সময় কাটান, প্রকৃতির কোলে, শান্তির আবাসে।</p>
 <div class="times" id="times" role="group" aria-label="দিনের সময়"></div>
 </div>
 </section>
@@ -100,17 +100,18 @@ header .btn{min-height:44px;padding:4px 18px}
 <style>
 .grounds{background:var(--mist);padding-block:clamp(48px,7vw,92px)}
 .grounds .lead{margin:14px 0 30px}
-.shots{display:grid;grid-auto-rows:clamp(300px,37vw,480px);grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.park{margin-top:36px;background:#fff;border-radius:8px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:center}.park img{width:100%;height:auto}.park ol{margin:16px 0 0;padding:0 0 0 1.6em;columns:3 150px;column-gap:28px}.park li{padding:4px 0 4px 4px;break-inside:avoid}.park li::marker{color:var(--roof);font-weight:700}@media(max-width:860px){.park{grid-template-columns:minmax(0,1fr)}}
+.shots{display:grid;grid-template-rows:clamp(300px,37vw,480px) auto clamp(300px,37vw,480px);grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
 .shots button{position:relative;padding:0;border:0;background:var(--leaf);border-radius:6px;overflow:hidden;cursor:zoom-in;line-height:0;min-height:0}
 .shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .shots span{position:absolute;left:0;bottom:0;background:var(--leaf);color:#fff;font-size:16px;line-height:1.4;padding:6px 14px;border-radius:0 6px 0 0}
 .shots button:nth-child(1){grid-column:span 8}.shots button:nth-child(2){grid-column:span 4}
-.shots button:nth-child(3){grid-column:span 5}.shots button:nth-child(4){grid-column:span 7}
+.shots button:nth-child(3),.shots button:nth-child(4){grid-column:span 6;height:clamp(200px,21vw,270px)}.shots button:nth-child(5){grid-column:span 5}.shots button:nth-child(6){grid-column:span 7}
 .fac{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
 .fac li{border-top:2px solid var(--leaf);padding:14px 0 20px}.fac b{display:block;font-size:20px}
-@media(max-width:760px){.shots{grid-auto-rows:auto}.shots button:nth-child(n){grid-column:1/-1;aspect-ratio:4/3}.shots button:nth-child(2){aspect-ratio:4/5}.fac{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}}
-dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh;color:#fff}dialog::backdrop{background:#06170fe6}
-dialog img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}dialog div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:12px}
+@media(max-width:760px){.shots{grid-template-rows:none}.shots button:nth-child(n){grid-column:1/-1;aspect-ratio:4/3}.shots button:nth-child(2){aspect-ratio:4/5}.shots button:nth-child(3),.shots button:nth-child(4){aspect-ratio:2.3;height:auto}.fac{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{background:#06170fe6}
+#big{background:none;color:#fff}#big img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}#big div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:12px}
 </style>
 <section class="grounds" id="grounds"><div class="wrap">
 <h2 data-en="Walk the grounds">প্রাঙ্গণটা ঘুরে দেখুন</h2>
@@ -118,10 +119,13 @@ dialog img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}dialog
 <div class="shots" id="shots">
 <button type="button"><img src="images/lawn-rose-garden.jpg" loading="lazy" alt=""><span data-en="Lawn and rose garden">খোলা মাঠ ও গোলাপ বাগান</span></button>
 <button type="button"><img src="images/verandah-pine.jpg" loading="lazy" alt=""><span data-en="Verandah under the pine">পাইনগাছের পাশে বারান্দা</span></button>
+<button type="button"><img src="images/aerial-pool.jpg" loading="lazy" alt=""><span data-en="Pool and cottages from above">ওপর থেকে পুল ও কটেজ</span></button>
+<button type="button"><img src="images/palm-lawn.jpg" loading="lazy" alt=""><span data-en="Palms by the main building">মূল ভবনের সামনে নারকেলগাছ</span></button>
 <button type="button"><img src="images/pool-day.jpg" loading="lazy" alt=""><span data-en="Swimming pool">সুইমিং পুল</span></button>
 <button type="button"><img src="images/pool-sunset.jpg" loading="lazy" alt=""><span data-en="Sunset by the pool">পুলের ধারে সূর্যাস্ত</span></button>
 </div>
 <ul class="fac" id="fac"></ul>
+<div class="park"><div><h3 data-en="Children&#39;s park and adventure">শিশু পার্ক ও অ্যাডভেঞ্চার</h3><p data-en="The park design has 12 things to do. Ask which are open on your date.">পার্কের নকশায় আছে ১২টি আয়োজন। আপনার তারিখে কোনগুলো চালু, জেনে নিন।</p><ol id="park"></ol></div><img src="images/kids-park-plan.jpg" loading="lazy" alt="শিশু পার্কের নকশা"></div>
 </div>
 <dialog id="big"><img id="bimg" alt=""><div><span id="bcap"></span><button class="btn" id="bx" type="button" data-en="Close">বন্ধ করুন</button></div></dialog>
 </section>
@@ -153,10 +157,60 @@ dialog img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}dialog
 <svg class="jhalor" style="--c:#fff;background:var(--leaf);margin:0 0 -1px;position:relative;z-index:1" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <section class="agro" id="agro"><div class="wrap">
 <div class="top"><h2 data-en="What the season brings">কোন মৌসুমে কী পাবেন</h2>
-<p data-en="The agro side of the project is still being developed. Until it opens, here is what Gazipur grows through the year, so you can choose when to come.">অ্যাগ্রো অংশের উন্নয়নকাজ চলছে। ততদিন গাজীপুর অঞ্চলের সারা বছরের ফসল দেখে ঠিক করুন, কখন আসবেন।</p></div>
+<p data-en="A fruit orchard and a modern agro farm are being built alongside the resort. Here is what Gazipur grows through the year, so you can choose when to come.">রিসোর্টের সঙ্গে গড়ে উঠছে ফলের বাগান ও আধুনিক এগ্রো ফার্ম। গাজীপুর অঞ্চলে সারা বছর কী ফলে, দেখে ঠিক করুন কখন আসবেন।</p></div>
 <div class="cal" id="cal"></div>
 <p class="src" data-en="Usual seasons for the region, not a list of the resort's own produce. Ask what is available on your date.">এগুলো অঞ্চলের সাধারণ মৌসুম, রিসোর্টের নিজস্ব উৎপাদনের তালিকা নয়। আপনার তারিখে কী আছে, ফোনে জেনে নিন।</p>
 </div></section>
+
+<style>
+.share{padding-block:clamp(56px,8vw,104px)}
+.share .lead{margin:14px 0 32px}
+.tiers{display:grid;grid-template-columns:1fr 1fr;border-radius:8px;overflow:hidden;color:#fff}
+.tiers div{background:var(--leaf);padding:clamp(22px,3.4vw,44px)}.tiers div+div{background:var(--roof)}
+.tiers b{display:block;font-size:clamp(34px,5vw,64px);font-stretch:80%;font-weight:800;line-height:1.25}.tiers span{font-size:20px;font-weight:600}.tiers p{font-size:19px}.tiers img{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:2.1;object-fit:cover;border-radius:6px;margin-top:22px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 32px;margin-bottom:32px}.facts b{display:block;font-size:clamp(40px,5vw,62px);font-stretch:80%;font-weight:800;line-height:1.15;color:var(--roof)}@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}}
+.steps{list-style:none;counter-reset:s;margin:14px 0 0;padding:0}.steps li{counter-increment:s;position:relative;padding:9px 0 9px 46px}.steps li::before{content:counter(s,bengali);position:absolute;left:0;top:7px;width:32px;height:32px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}html[lang=en] .steps li::before{content:counter(s)}
+.wh{margin-top:40px}
+.perks{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);margin-top:40px}
+.ticks{list-style:none;margin:14px 0 0;padding:0}.ticks li{padding:11px 0 11px 34px;border-bottom:1px solid #c9d8c0;position:relative}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:16px;height:9px;border:solid var(--roof);border-width:0 0 3.5px 3.5px;transform:rotate(-45deg)}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}.who a{display:flex;flex-direction:column;background:var(--mist);border-radius:6px;padding:16px 18px;text-decoration:none;line-height:1.4}.who a:hover{background:#d9ecc6}.who small{font-size:15px;color:#3d5a48}.who b{font-size:24px;font-stretch:85%;color:var(--roofd);margin-top:auto;padding-top:8px}@media(max-width:1000px){.who{grid-template-columns:1fr 1fr}}@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr)}}
+.fine{font-size:15px;color:#3d5a48;margin-top:16px}
+.aims{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(28px,5vw,72px);margin-top:52px;padding-top:32px;border-top:2px solid var(--leaf)}.aims p{margin-top:8px}
+@media(max-width:760px){.perks,.aims{grid-template-columns:minmax(0,1fr)}.tiers div{padding:20px 16px}}@media(max-width:420px){.tiers{grid-template-columns:minmax(0,1fr)}}
+#offer{width:min(900px,94vw);border-radius:10px;color:var(--ink);background:#fff;overflow:auto}
+#offer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+#offer .leaf{background:var(--mist);line-height:0;display:block}#offer .leaf img{width:100%;height:100%;object-fit:contain}
+#offer .txt{padding:30px 30px 26px;position:relative}#offer h2{font-size:clamp(28px,4vw,40px);padding-right:52px}
+#offer .pr{display:flex;flex-wrap:wrap;gap:6px 30px;margin:14px 0 4px}#offer .pr b{display:block;font-size:32px;font-stretch:82%;color:var(--roofd);line-height:1.2}
+#offer .ticks li{padding-block:7px}#offer .ticks li::before{top:13px}
+#ox{position:absolute;right:14px;top:14px;width:46px;height:46px;border:0;border-radius:50%;background:var(--leaf);color:#fff;font-size:26px;line-height:1;cursor:pointer}#ox:hover{background:var(--roof)}
+#offer .acts{margin-top:18px}
+@media(max-width:700px){#offer .in{grid-template-columns:minmax(0,1fr)}#offer .leaf{display:none}#offer .txt{padding:22px 20px}}
+@media(min-width:701px){#offer .see{display:none}}
+#offer[open]{animation:pop .28s ease-out}@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+</style>
+<section class="share" id="share"><div class="wrap">
+<h2 data-en="Holiday at a resort you own">ছুটি কাটান নিজের রিসোর্টে</h2>
+<p class="lead" data-en="Resort shares are on sale. Join as a shareholder or a director.">রিসোর্টের শেয়ার বিক্রি চলছে। শেয়ারহোল্ডার বা পরিচালক হিসেবে যুক্ত হোন।</p>
+<div class="facts" id="facts"></div>
+<div class="tiers">
+<div><span data-en="Shareholder, per share">শেয়ারহোল্ডার, প্রতি শেয়ার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><p data-en="Free stay every year: 2 nights, 3 days">প্রতি বছর ফ্রি থাকা: ২ রাত ৩ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><img src="images/room.jpg" loading="lazy" alt="কাঠের ছাদওয়ালা রুম"></div>
+<div><span data-en="Director">পরিচালক</span><b data-en="Tk 3 lakh">৩ লক্ষ টাকা</b><p data-en="Free stay every year: 3 nights, 4 days">প্রতি বছর ফ্রি থাকা: ৩ রাত ৪ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><img src="images/palm-walk.jpg" loading="lazy" alt="নারকেলগাছ ও মাঠের ওপারে কটেজ"></div></div>
+<div class="perks"><div><h3 data-en="Everyone who joins also gets">সবাই আরও যা পাবেন</h3><ul class="ticks" id="perks"></ul></div>
+<div><h3 data-en="Four steps to a share">শেয়ার নেওয়ার ৪ ধাপ</h3><ol class="steps" id="steps"></ol></div></div>
+<p class="fine" data-en="Dividends depend on profit and are not guaranteed. RJSC registration C-209394/2026.">লভ্যাংশ মুনাফার ওপর নির্ভরশীল, নিশ্চিত নয়। RJSC নিবন্ধন <span style="white-space:nowrap">C-209394/2026</span>।</p>
+<h3 class="wh" data-en="Talk to us about shares">শেয়ার নিয়ে কথা বলুন</h3><div class="who" id="who"></div>
+<div class="aims"><div><h3 data-en="Our vision">আমাদের ভিশন</h3><p data-en="To become one of the leading resort and agro businesses in Bangladesh and create lasting value for members.">বাংলাদেশের অন্যতম সেরা রিসোর্ট ও এগ্রো-ভিত্তিক প্রতিষ্ঠান হওয়া এবং সদস্যদের জন্য টেকসই মূল্য সৃষ্টি করা।</p></div><div><h3 data-en="Our mission">আমাদের মিশন</h3><p data-en="To build a successful company through good service, modern management, care for the environment and planned investment.">উন্নত সেবা, আধুনিক ব্যবস্থাপনা, পরিবেশবান্ধব উদ্যোগ ও পরিকল্পিত বিনিয়োগের মাধ্যমে একটি সফল প্রতিষ্ঠান গড়ে তোলা।</p></div></div>
+</div>
+<dialog id="offer" aria-labelledby="ot"><div class="in"><a class="leaf" href="images/leaflet.jpg" target="_blank" rel="noopener"><img src="images/leaflet.jpg" loading="lazy" alt="শেয়ার বিক্রির লিফলেট, বড় করে দেখতে চাপ দিন"></a>
+<div class="txt"><button id="ox" type="button" autofocus aria-label="বন্ধ করুন">×</button>
+<h2 id="ot" data-en="Holiday at a resort you own">ছুটি কাটান নিজের রিসোর্টে</h2><p data-en="Resort shares are on sale.">রিসোর্টের শেয়ার বিক্রি চলছে।</p>
+<div class="pr"><div><span data-en="Shareholder">শেয়ারহোল্ডার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><span data-en="2 nights, 3 days free a year">বছরে ২ রাত ৩ দিন ফ্রি</span></div><div><span data-en="Director">পরিচালক</span><b data-en="Tk 3 lakh">৩ লক্ষ টাকা</b><span data-en="3 nights, 4 days free a year">বছরে ৩ রাত ৪ দিন ফ্রি</span></div></div>
+<ul class="ticks" id="operks"></ul>
+<div class="acts"><a class="btn" href="tel:+8801875310325" data-en="Call 01875-310325">ফোন করুন 01875-310325</a><a class="btn alt" id="omore" href="#share" data-en="See details">বিস্তারিত দেখুন</a><a class="btn alt see" href="images/leaflet.jpg" target="_blank" rel="noopener" data-en="Open the leaflet">লিফলেট দেখুন</a></div>
+</div></div></dialog>
+</section>
 
 <style>
 .way{background:var(--sky)}
@@ -165,6 +219,7 @@ dialog img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}dialog
 .dist{display:grid;align-content:center;gap:18px}
 .dist div{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline}
 .dist b{font-size:44px;font-stretch:80%;line-height:1;font-weight:800}
+.dist ol{margin:0;padding:0;list-style:none}.dist li{position:relative;padding:0 0 14px 28px}.dist li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--roof)}.dist li:not(:last-child)::after{content:"";position:absolute;left:5.5px;top:20px;bottom:-8px;width:3px;background:var(--roof)}
 .dist .ln{grid-column:1/-1;height:12px;border-radius:3px;background:var(--roof);width:var(--w)}
 .tip{margin-top:26px;padding:16px 18px;background:#fff;border-radius:6px}
 .way{color:var(--ink)}
@@ -172,7 +227,7 @@ dialog img{display:block;max-width:96vw;max-height:80vh;border-radius:6px}dialog
 </style>
 <section class="way" id="way"><div class="wrap">
 <div><h2 data-en="Getting here">যেভাবে আসবেন</h2>
-<address data-en="Kathachura, Fulbaria, Kaliakair, Gazipur&lt;br&gt;Beside Shaldaha Bridge, near Hatkhola Bazar">কাথাচুরা, ফুলবাড়িয়া, কালিয়াকৈর, গাজীপুর<br>শালদহ ব্রিজের পাশে, হাটখোলা বাজারের কাছে</address>
+<address data-en="Kathachura village, Pirojali Road, Hotapara, Gazipur&lt;br&gt;Beside Shaldaha Bridge, near Hatkhola Bazar">কাথাচুড়া গ্রাম, পিরোজআলী রোড, হোতাপাড়া, গাজীপুর<br>শালদহ ব্রিজের পাশে, হাটখোলা বাজারের কাছে</address>
 <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=24.143052,90.3500884" target="_blank" rel="noopener" data-en="Open in Google Maps">গুগল ম্যাপে খুলুন</a>
 <p class="tip" data-en="The property was formerly Deepali Resort 1. If locals don't know the new name, ask for Deepali.">জায়গাটি আগে দীপালি রিসোর্ট ১ নামে পরিচিত ছিল। স্থানীয় কেউ নতুন নাম না চিনলে ‘দীপালি’ বলে জিজ্ঞেস করুন।</p></div>
 <div class="dist" id="dist"></div>
@@ -222,7 +277,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 </main>
 <svg class="jhalor" style="--c:#fff;background:var(--leaf)" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <footer><div class="wrap">
-<div class="fl"><img src="images/logo.png" alt="Ambassador Resort and Agro PLC লোগো" loading="lazy"><div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura, Fulbaria, Kaliakair, Gazipur">রিসোর্ট: কাথাচুরা, ফুলবাড়িয়া, কালিয়াকৈর, গাজীপুর</p><p data-en="Corporate office: Bashundhara R/A, Dhaka 1229">করপোরেট অফিস: বসুন্ধরা আ/এ, ঢাকা ১২২৯</p></div></div>
+<div class="fl"><img src="images/logo.png" alt="Ambassador Resort and Agro PLC লোগো" loading="lazy"><div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura village, Pirojali Road, Hotapara, Gazipur">রিসোর্ট: কাথাচুড়া গ্রাম, পিরোজআলী রোড, হোতাপাড়া, গাজীপুর</p><p data-en="Dhaka office: Lucky Alliance, Block C, Bashundhara">ঢাকা অফিস: লাকি অ্যালায়েন্স, ব্লক সি, বসুন্ধরা</p><p data-en="RJSC registration C-209394/2026">RJSC নিবন্ধন <span style="white-space:nowrap">C-209394/2026</span></p></div></div>
 <div><h3 data-en="Contact">যোগাযোগ</h3><a href="tel:+8801875310325">+880 1875-310325</a><br><a href="mailto:ambassadorresort7@gmail.com">ambassadorresort7@gmail.com</a></div>
 <div><h3 data-en="Facebook">ফেসবুক</h3><a href="https://www.facebook.com/p/Ambassador-Resort-Agro-Plc-61582209110507/" target="_blank" rel="noopener" data-en="Page">পেজ</a><br><a href="https://www.facebook.com/groups/776078512008429/" target="_blank" rel="noopener" data-en="Community group">কমিউনিটি গ্রুপ</a></div>
 </div></footer>
@@ -235,12 +290,16 @@ let L='bn',T=0;
 const t=o=>o[L],num=s=>L==='bn'?String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]):String(s);
 const TIMES=[{bn:'সকাল',en:'Morning'},{bn:'সন্ধ্যা',en:'Sunset'}];
 const FAC=[
- {bn:'কটেজ',en:'Cottages',d:{bn:'লাল চালের বাংলো আর ইটের কটেজ।',en:'A red-roofed bungalow and brick cottages.'}},
- {bn:'পুল',en:'Pool',d:{bn:'মাঠের ধারে খোলা আকাশের নিচে।',en:'Open air, right beside the lawn.'}},
- {bn:'পুকুর',en:'Pond',d:{bn:'মাছ ধরা আর নৌকায় ঘোরা।',en:'Fishing and boating.'}},
- {bn:'খেলা',en:'Games',d:{bn:'মাঠে আউটডোর, বৃষ্টিতে ইনডোর।',en:'Outdoors on the lawn, indoors when it rains.'}},
- {bn:'কিডস জোন',en:'Kids zone',d:{bn:'ছোটদের খেলা আর অ্যাডভেঞ্চার।',en:'Play and adventure for children.'}},
- {bn:'মিটিং ও ক্যাটারিং',en:'Meetings and catering',d:{bn:'সভা, প্রশিক্ষণ আর খাবারের আয়োজন।',en:'Space for meetings and training, with food.'}}];
+ {bn:'সুইমিং পুল',en:'Swimming pool',d:{bn:'পরিবার নিয়ে সাঁতার।',en:'A swim with the family.'}},
+ {bn:'ফুলের বাগান',en:'Flower garden',d:{bn:'গাছপালায় ঘেরা হাঁটার পথ।',en:'Walking paths among trees and flowers.'}},
+ {bn:'পুকুর ও নৌকা',en:'Pond and boat',d:{bn:'মাছ আর নৌকায় ঘোরা।',en:'Fish in the water and rides on it.'}},
+ {bn:'সবুজ মাঠ',en:'Green field',d:{bn:'পিকনিক, খেলা ও অনুষ্ঠান।',en:'Picnics, games and events.'}},
+ {bn:'কটেজ ও রুম',en:'Cottages and rooms',d:{bn:'কোলাহল থেকে দূরে রাতযাপন।',en:'A night away from the noise.'}},
+ {bn:'মিটিং ও ক্যাটারিং',en:'Meetings and catering',d:{bn:'সভা, সেমিনার আর খাবারের আয়োজন।',en:'Meetings and seminars, with food arranged.'}}];
+const PARK=[['জিপলাইন','Zipline'],['কিডস জিপলাইন','Kids zipline'],['পোর্টেবল জিপলাইন','Portable zipline'],['ক্লাইম্বিং ওয়াল','Climbing wall'],['মিস্টেরিয়াস কেভ','Mysterious cave'],['বাউন্সিং প্লেটস','Bouncing plates'],['স্পিডি স্পিনার','Speedy spinner'],['স্পাইডার ওয়েব সুইং','Spider web swing'],['সি-স','See-saw'],['ক্লাইম্বিং ট্রি','Climbing tree'],['রিফ্লেক্সোলজি ওয়াক','Reflexology walk'],['বসার স্থান','Seating']];
+const TEAM=[['ডাঃ হাসমত আলী','Dr. Hasmat Ali','এক্সিকিউটিভ চেয়ারম্যান ও সিইও','Executive Chairman & CEO','01713-106183'],['ইঞ্জি. মোঃ জাহেদ মুরাদ','Eng. Md. Zahed Murad','কো-চেয়ারম্যান','Co-Chairman','01819-248233'],['মোহাম্মদ রেজাউল কাদের চৌধুরী রুমান','Mohammed Rezaul Quader Chowdhury Ruman','অতিরিক্ত ব্যবস্থাপনা পরিচালক','Additional Managing Director','01714-107799'],['মোঃ হাবিবুল আলম শিমুল','Md. Habibul Alam Shimul','পরিচালক, জনসংযোগ','Director, Public Relations','01758-966955']];
+const FACTS=[['৬.৫০','6.50','বিঘা চালু রিসোর্ট, জমি রেজিস্ট্রি করা','bigha running resort on registered land'],['৩৫৫','355','সদস্যের যৌথ প্রতিষ্ঠান','members own it together'],['৭','7','তলা নতুন ভবন নির্মাণাধীন','storey new building under construction'],['১০০','100','বিঘা পর্যন্ত বড় করার লক্ষ্য','bigha is the size it aims to reach']];
+const STEPS=[['রিসোর্ট ঘুরে দেখুন, শর্ত পড়ুন','Visit the resort and read the terms'],['NID কপি, ছবি ও TIN সনদ দিন','Give an NID copy, photo and TIN certificate'],['কোম্পানির নামে চেক লিখুন','Write a cheque in the company\'s name'],['ব্যাংক এশিয়ায় জমা দিয়ে রসিদ নিন','Deposit it at Bank Asia and keep the receipt']];
 const PLANS=[
  {k:'day',bn:'দিনের পিকনিক',en:'Day picnic',d:{bn:'সকালে এসে সন্ধ্যায় ফেরা। মাঠ, পুল, পুকুর আর দুপুরের খাবার।',en:'Arrive in the morning, home by evening. Lawn, pool, pond and lunch.'}},
  {k:'night',bn:'কটেজে রাতযাপন',en:'Overnight stay',d:{bn:'পরিবার বা বন্ধুদের নিয়ে এক-দুই রাত, শহরের শব্দ থেকে দূরে।',en:'A night or two with family or friends, away from city noise.'}},
@@ -250,7 +309,8 @@ const CROPS=[
  {bn:'কাঁঠাল',en:'Jackfruit',k:'#f2b632',m:[6,7,8]},{bn:'আম',en:'Mango',k:'#ff8f4a',m:[5,6,7]},{bn:'লিচু',en:'Litchi',k:'#ef5a6b',m:[5,6]},
  {bn:'বোরো ধান কাটা',en:'Boro rice harvest',k:'#e6d36a',m:[4,5]},{bn:'আমন ধান কাটা',en:'Aman rice harvest',k:'#d9b457',m:[11,12]},{bn:'শীতের সবজি',en:'Winter vegetables',k:'#7ed069',m:[11,12,1,2]},{bn:'খেজুরের রস',en:'Date palm sap',k:'#d98a55',m:[12,1,2]}];
 const MON={bn:['জানু','ফেব','মার্চ','এপ্রি','মে','জুন','জুল','আগ','সেপ','অক্টো','নভে','ডিসে'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
-const DIST=[{km:'2.4',bn:'কিমি দূরে নুহাশ পল্লী',en:'km to Nuhash Polli'},{km:'34',bn:'কিমি দূরে শাহজালাল বিমানবন্দর',en:'km to Shahjalal Airport'}];
+const ROUTE={bn:['মহাখালী','বিমানবন্দর সড়ক','ঢাকা-ময়মনসিংহ মহাসড়ক','হোতাপাড়া','পিরোজআলী রোড','রিসোর্ট'],en:['Mohakhali','Airport Road','Dhaka-Mymensingh Highway','Hotapara','Pirojali Road','The resort']};
+const PERKS=[{bn:'মুনাফা হলে আনুপাতিক লভ্যাংশ',en:'A proportional dividend when there is a profit'},{bn:'এগ্রো প্রজেক্টের পণ্য কম দামে',en:'Agro project produce at a lower price'},{bn:'বার্ষিক সভায় মতামতের সুযোগ',en:'A say at the annual general meeting'}];
 const statics=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.innerHTML,e.dataset.en]);
 
 function time(i){T=i;document.querySelectorAll('.hero .ph').forEach((p,j)=>p.classList.toggle('on',i===j));[...$('times').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
@@ -265,7 +325,12 @@ function draw(){
  const now=new Date().getMonth()+1,twelve=[...Array(12)].map((_,i)=>i+1);
  $('cal').innerHTML=`<div class="mons"><b>${L==='bn'?'মাস':'Month'}</b><div class="mbar">${twelve.map(m=>`<span class="${m===now?'now':''}">${MON[L][m-1]}</span>`).join('')}</div></div>`+
   CROPS.map(c=>`<div class="crop"><b>${t(c)}</b><div class="mbar" role="img" aria-label="${c.m.map(m=>MON[L][m-1]).join(', ')}" style="--k:${c.k}">${twelve.map(m=>`<i class="${c.m.includes(m)?'on':''}"></i>`).join('')}</div></div>`).join('');
- $('dist').innerHTML=DIST.map(d=>`<div><b>${num(d.km)}</b><span>${t(d)}</span><span class="ln" style="--w:${d.km/34*100}%"></span></div>`).join('')+`<p>${L==='bn'?'সরলরেখায় মাপা। সড়কপথে দূরত্ব আরও বেশি।':'Measured in a straight line. The road distance is longer.'}</p>`;
+ $('dist').innerHTML=`<div><b>${num('45')}</b><span>${L==='bn'?'কিমি মহাখালী থেকে':'km from Mohakhali'}</span></div><ol>${ROUTE[L].map(x=>`<li>${x}</li>`).join('')}</ol>`;
+ const i=L==='bn'?0:1;
+ $('perks').innerHTML=PERKS.map(p=>`<li>${t(p)}</li>`).join('');$('operks').innerHTML=`<li>${i?'50% off every stay beyond that':'এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়'}</li>`+$('perks').innerHTML;
+ $('facts').innerHTML=FACTS.map(f=>`<div><b>${f[i]}</b>${f[2+i]}</div>`).join('');
+ $('steps').innerHTML=STEPS.map(s=>`<li>${s[i]}</li>`).join('');$('park').innerHTML=PARK.map(s=>`<li>${s[i]}</li>`).join('');
+ $('who').innerHTML=TEAM.map(m=>`<a href="tel:+88${m[4].replace('-','')}"><span>${m[i]}</span><small>${m[2+i]}</small><b>${m[4]}</b></a>`).join('');
  time(T);if(!$('done').hidden)compose();
 }
 function compose(){
@@ -292,6 +357,12 @@ $('form').onsubmit=e=>{e.preventDefault();
  compose();$('form').hidden=true;$('done').hidden=false;$('done').focus()};
 $('edit').onclick=()=>{$('done').hidden=true;$('form').hidden=false};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent=L==='bn'?'কপি হয়েছে':'Copied'}catch{getSelection().selectAllChildren($('out'))}};
+// পপ-আপ: ৫ সেকেন্ড পর একবার আসে। ফরম লেখার সময় বা ছবি বড় করা থাকলে অপেক্ষা করে।
+const POPUP_DELAY=5000,seen=()=>{try{return sessionStorage.getItem('offer')}catch{return null}};
+const offer=()=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('big').open||!$('done').hidden)return setTimeout(offer,POPUP_DELAY);$('offer').showModal();try{sessionStorage.setItem('offer','1')}catch{}};
+if(!seen())setTimeout(offer,POPUP_DELAY);
+$('ox').onclick=$('omore').onclick=()=>$('offer').close();
+$('offer').onclick=e=>{if(e.target===$('offer'))$('offer').close()};
 draw();
 }
 </script>
