@@ -2,12 +2,12 @@
 
 Website for Ambassador Resort & Agro PLC, Kaliakair, Gazipur. One static page in Bangla and English, with no build step.
 
-**Status: draft (v1.0.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
+**Status: draft (v1.1.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
 
 ## Files
 
 - `index.html`: the whole site (markup, styles, script)
-- `images/`: photos used on the page
+- `images/`: photos and logo used on the page
 
 ## Change something
 

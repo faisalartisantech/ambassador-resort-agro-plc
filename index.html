@@ -7,6 +7,10 @@
 <meta name="robots" content="noindex">
 <title>Ambassador Resort &amp; Agro PLC</title>
 <meta name="description" content="গাজীপুরের কালিয়াকৈরে লাল চালের কটেজ, পুকুর, সুইমিং পুল আর খোলা মাঠ। পিকনিক, রাতযাপন ও করপোরেট আয়োজন।">
+<meta property="og:title" content="Ambassador Resort &amp; Agro PLC">
+<meta property="og:description" content="গাজীপুরে লাল চালের কটেজ, পুকুর, সুইমিং পুল আর খোলা মাঠ।">
+<meta property="og:image" content="https://ambassador-resort-agro-plc.vercel.app/images/bungalow.jpg">
+<link rel="icon" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
 <style>
@@ -35,17 +39,18 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 .draft{background:#ffc83d;color:#2b2100;text-align:center;font-size:14px;padding:5px 16px}
 header{position:sticky;top:0;z-index:20;background:var(--leaf);color:#fff}
 header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
-.brand{text-decoration:none;font-stretch:88%;font-weight:800;font-size:22px;line-height:1.1;margin-right:auto}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-stretch:88%;font-weight:800;font-size:22px;line-height:1.1;margin-right:auto}
+.brand img{height:104px;width:auto;margin-block:6px -34px;filter:drop-shadow(0 3px 8px #0007)}
 .brand small{display:block;font-weight:500;font-size:14px;color:#cfe6bd}
 header nav{display:flex;gap:22px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .lang{min-height:44px;padding:4px 14px;border:1.5px solid #ffffff66;border-radius:6px;background:none;cursor:pointer}
 header .btn{min-height:44px;padding:4px 18px}
-@media(max-width:900px){header nav{display:none}header .wrap{gap:10px}}
+@media(max-width:900px){.brand img{height:60px;margin-block:4px}header nav{display:none}header .wrap{gap:10px}}
 @media(max-width:480px){header .btn{display:none}.brand{font-size:19px}}
 </style>
-<div class="draft" data-en="Draft preview for review. Not yet approved for publication.">খসড়া প্রিভিউ, অনুমোদনের জন্য। এখনো প্রকাশিত নয়।</div>
+<div class="draft" data-en="Draft preview, awaiting the resort&#39;s approval.">খসড়া প্রিভিউ, রিসোর্টের অনুমোদনের অপেক্ষায়।</div>
 <header><div class="wrap">
-<a class="brand" href="#top">Ambassador<small>Resort &amp; Agro PLC</small></a>
+<a class="brand" href="#top"><img src="images/logo.png" alt=""><span>Ambassador<small>Resort &amp; Agro PLC</small></span></a>
 <nav aria-label="মূল মেনু"><a href="#stay" data-en="Cottages">কটেজ</a><a href="#grounds" data-en="Grounds">প্রাঙ্গণ</a><a href="#plan" data-en="Plan a visit">আয়োজন</a><a href="#agro" data-en="Agro">অ্যাগ্রো</a><a href="#way" data-en="Getting here">পথ</a></nav>
 <button class="lang" id="lang" type="button" lang="en">English</button>
 <a class="btn" href="#book" data-en="Request a booking">বুকিং অনুরোধ</a>
@@ -186,7 +191,7 @@ input,select,textarea{width:100%;min-height:50px;padding:10px 12px;border:1.5px 
 details{border-top:1px solid #b9cabf;padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:32px}details p{padding-top:6px}.faq{margin-top:30px}
 @media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--leaf);color:#fff;padding:20px 0 40px}
-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top:36px}footer h2{font-size:34px}footer h3{font-size:18px;margin-bottom:6px}footer a{overflow-wrap:anywhere}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top:36px}footer h2{font-size:34px;margin-bottom:8px}.fl{display:flex;gap:26px;align-items:center}.fl img{width:150px;flex:none}@media(max-width:480px){.fl{display:block}.fl img{margin-bottom:14px}}footer h3{font-size:18px;margin-bottom:6px}footer a{overflow-wrap:anywhere}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="book" id="book"><div class="wrap">
@@ -217,7 +222,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 </main>
 <svg class="jhalor" style="--c:#fff;background:var(--leaf)" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <footer><div class="wrap">
-<div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura, Fulbaria, Kaliakair, Gazipur">রিসোর্ট: কাথাচুরা, ফুলবাড়িয়া, কালিয়াকৈর, গাজীপুর</p><p data-en="Corporate office: Bashundhara R/A, Dhaka 1229">করপোরেট অফিস: বসুন্ধরা আ/এ, ঢাকা ১২২৯</p></div>
+<div class="fl"><img src="images/logo.png" alt="Ambassador Resort and Agro PLC লোগো" loading="lazy"><div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura, Fulbaria, Kaliakair, Gazipur">রিসোর্ট: কাথাচুরা, ফুলবাড়িয়া, কালিয়াকৈর, গাজীপুর</p><p data-en="Corporate office: Bashundhara R/A, Dhaka 1229">করপোরেট অফিস: বসুন্ধরা আ/এ, ঢাকা ১২২৯</p></div></div>
 <div><h3 data-en="Contact">যোগাযোগ</h3><a href="tel:+8801875310325">+880 1875-310325</a><br><a href="mailto:ambassadorresort7@gmail.com">ambassadorresort7@gmail.com</a></div>
 <div><h3 data-en="Facebook">ফেসবুক</h3><a href="https://www.facebook.com/p/Ambassador-Resort-Agro-Plc-61582209110507/" target="_blank" rel="noopener" data-en="Page">পেজ</a><br><a href="https://www.facebook.com/groups/776078512008429/" target="_blank" rel="noopener" data-en="Community group">কমিউনিটি গ্রুপ</a></div>
 </div></footer>
