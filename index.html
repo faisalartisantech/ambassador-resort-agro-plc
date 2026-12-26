@@ -249,7 +249,7 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 .tiers b{display:block;font-size:clamp(34px,5vw,64px);font-stretch:80%;font-weight:800;line-height:1.25}.tiers span{font-size:20px;font-weight:600}.tiers p{font-size:19px}.tiers img{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:2.1;object-fit:cover;border-radius:6px;margin-top:22px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 32px;margin-bottom:32px}.facts b{display:block;font-size:clamp(40px,5vw,62px);font-stretch:80%;font-weight:800;line-height:1.15;color:var(--roof)}@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}}
 .steps{list-style:none;counter-reset:s;margin:14px 0 0;padding:0}.steps li{counter-increment:s;position:relative;padding:9px 0 9px 46px}.steps li::before{content:counter(s,bengali);position:absolute;left:0;top:7px;width:32px;height:32px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}html[lang=en] .steps li::before{content:counter(s)}
-.wh{margin-top:40px}
+.wh{margin-top:40px}#obro{margin-top:22px}
 .perks{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);margin-top:40px}
 .ticks{list-style:none;margin:14px 0 0;padding:0}.ticks li{padding:11px 0 11px 34px;border-bottom:1px solid #c9d8c0;position:relative}
 .ticks li::before{content:"";position:absolute;left:4px;top:17px;width:16px;height:9px;border:solid var(--roof);border-width:0 0 3.5px 3.5px;transform:rotate(-45deg)}
@@ -257,16 +257,14 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 .fine{font-size:15px;color:#3d5a48;margin-top:16px}
 .aims{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(28px,5vw,72px);margin-top:52px;padding-top:32px;border-top:2px solid var(--leaf)}.aims p{margin-top:8px}
 @media(max-width:760px){.perks,.aims{grid-template-columns:minmax(0,1fr)}.tiers div{padding:20px 16px}}@media(max-width:420px){.tiers{grid-template-columns:minmax(0,1fr)}}
-#offer{width:min(900px,94vw);border-radius:10px;color:var(--ink);background:#fff;overflow:auto}
-#offer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
-#offer .leaf{background:var(--mist);line-height:0;display:block}#offer .leaf img{width:100%;height:100%;object-fit:contain}
-#offer .txt{padding:30px 30px 26px;position:relative}#offer h2{font-size:clamp(28px,4vw,40px);padding-right:52px}
-#offer .pr{display:flex;flex-wrap:wrap;gap:6px 30px;margin:14px 0 4px}#offer .pr b{display:block;font-size:32px;font-stretch:82%;color:var(--roofd);line-height:1.2}
-#offer .ticks li{padding-block:7px}#offer .ticks li::before{top:13px}
-#ox{position:absolute;right:14px;top:14px;width:46px;height:46px;border:0;border-radius:50%;background:var(--leaf);color:#fff;font-size:26px;line-height:1;cursor:pointer}#ox:hover{background:var(--roof)}
-#offer .acts{margin-top:18px}
-@media(max-width:700px){#offer .in{grid-template-columns:minmax(0,1fr)}#offer .leaf{display:none}#offer .txt{padding:22px 20px}}
-@media(min-width:701px){#offer .see{display:none}}
+#offer{--h:min(calc(94vh - 78px),calc(94vw/3/.4706));width:calc(var(--h)*.4706*3);max-height:none;overflow:hidden;border-radius:12px;background:var(--leaf);color:#fff}
+#offer .pages{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}#offer .pages::-webkit-scrollbar{display:none}
+#offer .pages a{flex:none;height:var(--h);width:calc(var(--h)*.4706);line-height:0;scroll-snap-align:start;background:#0b3f29}#offer .pages img{width:100%;height:100%;object-fit:cover}
+#offer .tools{display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:78px}#offer .tools .cnt{min-width:64px;text-align:center;font-weight:600}#offer .tools .btn{min-height:50px}#offer .tools .btn:first-of-type{margin-left:auto}
+#offer .tools .btn.alt{background:#fff;color:var(--leaf)}
+.arr{width:50px;height:50px;border:2px solid #ffffff80;border-radius:50%;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}.arr:hover{background:#ffffff26}.arr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.arr:disabled{opacity:.35;cursor:default}
+#ox{position:absolute;z-index:2;right:12px;top:12px;width:48px;height:48px;border:2px solid #fff;border-radius:50%;background:#17402a;color:#fff;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 10px #0008}#ox:hover{background:var(--roof)}
+@media(max-width:760px){#offer{--h:min(calc(92svh - 74px),calc(84vw/.4706));--w:calc(var(--h)*.4706);width:94vw;max-width:94vw}#offer .pages{gap:10px;padding-inline:calc((94vw - var(--w))/2)}#offer .pages a{scroll-snap-align:center}#offer .tools{padding:10px;gap:6px;min-height:74px}#offer .tools .btn{padding-inline:14px;flex:0 1 auto}#offer .tools .cnt{min-width:46px}.arr{width:46px;height:46px}#offer .tools .arr:last-of-type{margin-right:auto}}
 #offer[open]{animation:pop .28s ease-out}@keyframes pop{from{opacity:0;transform:translateY(16px)}}
 </style>
 <section class="share" id="share"><div class="wrap">
@@ -274,21 +272,19 @@ dialog{border:0;padding:0;max-width:96vw;max-height:94vh}dialog::backdrop{backgr
 <p class="lead" data-en="A limited number of resort shares are on sale. Members of the Chattogram Samiti who share our honest, positive outlook are invited.">রিসোর্টের শেয়ার বিক্রি চলছে, সীমিত সংখ্যক শেয়ার বাকি। সৎ ও ইতিবাচক মানসিকতার চট্টগ্রাম সমিতির সদস্যদের আমন্ত্রণ।</p>
 <div class="facts" id="facts"></div>
 <div class="tiers">
-<div><span data-en="Shareholder, per share">শেয়ারহোল্ডার, প্রতি শেয়ার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><p data-en="Free stay every year: 2 nights, 3 days">প্রতি বছর ফ্রি থাকা: ২ রাত ৩ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><img src="images/room.jpg" loading="lazy" alt="কাঠের ছাদওয়ালা রুম"></div>
-<div><span data-en="Director">পরিচালক</span><b data-en="Tk 3 lakh">৩ লক্ষ টাকা</b><p data-en="Free stay every year: 3 nights, 4 days">প্রতি বছর ফ্রি থাকা: ৩ রাত ৪ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><img src="images/palm-walk.jpg" loading="lazy" alt="নারকেলগাছ ও মাঠের ওপারে কটেজ"></div></div>
+<div><span data-en="Shareholder, per share">শেয়ারহোল্ডার, প্রতি শেয়ার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><p data-en="Free stay every year: 2 nights, 3 days">প্রতি বছর ফ্রি থাকা: ২ রাত ৩ দিন</p><p data-en="40% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৪০% ছাড়</p><p data-en="30% off restaurant bills">রেস্টুরেন্ট বিলের ওপর ৩০% ছাড়</p><img src="images/room.jpg" loading="lazy" alt="কাঠের ছাদওয়ালা রুম"></div>
+<div><span data-en="Director">পরিচালক</span><b data-en="Tk 3 lakh">৩ লক্ষ টাকা</b><p data-en="Free stay every year: 3 nights, 4 days">প্রতি বছর ফ্রি থাকা: ৩ রাত ৪ দিন</p><p data-en="50% off every stay beyond that">এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়</p><p data-en="30% off restaurant bills">রেস্টুরেন্ট বিলের ওপর ৩০% ছাড়</p><img src="images/palm-walk.jpg" loading="lazy" alt="নারকেলগাছ ও মাঠের ওপারে কটেজ"></div></div>
 <div class="perks"><div><h3 data-en="Everyone who joins also gets">সবাই আরও যা পাবেন</h3><ul class="ticks" id="perks"></ul></div>
 <div><h3 data-en="Four steps to a share">শেয়ার নেওয়ার ৪ ধাপ</h3><ol class="steps" id="steps"></ol></div></div>
 <p class="fine" data-en="Dividends depend on profit and are not guaranteed. RJSC registration C-209394/2026.">লভ্যাংশ মুনাফার ওপর নির্ভরশীল, নিশ্চিত নয়। RJSC নিবন্ধন <span style="white-space:nowrap">C-209394/2026</span>।</p>
+<button class="btn" id="obro" type="button" data-en="See the brochure">ব্রোশিউর দেখুন</button>
 <h3 class="wh" data-en="Talk to us about shares">শেয়ার নিয়ে কথা বলুন</h3><div class="who" id="who"></div>
 <div class="aims"><div><h3 data-en="Our vision">আমাদের ভিশন</h3><p data-en="To become one of the leading resort and agro businesses in Bangladesh and create lasting value for members.">বাংলাদেশের অন্যতম সেরা রিসোর্ট ও এগ্রো-ভিত্তিক প্রতিষ্ঠান হওয়া এবং সদস্যদের জন্য টেকসই মূল্য সৃষ্টি করা।</p></div><div><h3 data-en="Our mission">আমাদের মিশন</h3><p data-en="To build a successful company through good service, modern management, care for the environment and planned investment.">উন্নত সেবা, আধুনিক ব্যবস্থাপনা, পরিবেশবান্ধব উদ্যোগ ও পরিকল্পিত বিনিয়োগের মাধ্যমে একটি সফল প্রতিষ্ঠান গড়ে তোলা।</p></div></div>
 </div>
-<dialog id="offer" aria-labelledby="ot"><div class="in"><a class="leaf" href="images/leaflet.jpg" target="_blank" rel="noopener"><img src="images/leaflet.jpg" loading="lazy" alt="শেয়ার বিক্রির লিফলেট, বড় করে দেখতে চাপ দিন"></a>
-<div class="txt"><button id="ox" type="button" autofocus aria-label="বন্ধ করুন">×</button>
-<h2 id="ot" data-en="Holiday at a resort you own">ছুটি কাটান নিজের রিসোর্টে</h2><p data-en="Resort shares are on sale.">রিসোর্টের শেয়ার বিক্রি চলছে।</p>
-<div class="pr"><div><span data-en="Shareholder">শেয়ারহোল্ডার</span><b data-en="Tk 2 lakh">২ লক্ষ টাকা</b><span data-en="2 nights, 3 days free a year">বছরে ২ রাত ৩ দিন ফ্রি</span></div><div><span data-en="Director">পরিচালক</span><b data-en="Tk 3 lakh">৩ লক্ষ টাকা</b><span data-en="3 nights, 4 days free a year">বছরে ৩ রাত ৪ দিন ফ্রি</span></div></div>
-<ul class="ticks" id="operks"></ul>
-<div class="acts"><a class="btn" href="tel:+8801875310325" data-en="Call 01875-310325">ফোন করুন 01875-310325</a><a class="btn alt" id="omore" href="#share" data-en="See details">বিস্তারিত দেখুন</a><a class="btn alt see" href="images/leaflet.jpg" target="_blank" rel="noopener" data-en="Open the leaflet">লিফলেট দেখুন</a></div>
-</div></div></dialog>
+<dialog id="offer" aria-label="রিসোর্টের ব্রোশিউর"><button id="ox" type="button" autofocus aria-label="বন্ধ করুন">×</button>
+<div class="pages" id="pages" tabindex="0"><a href="images/brochure/1.webp" target="_blank" rel="noopener"><img src="images/brochure/1.webp" width="1080" height="2295" loading="lazy" alt="ব্রোশিউরের কভার: ছুটি কাটান নিজের রিসোর্টে, শেয়ার শুরু ২ লক্ষ টাকা থেকে"></a><a href="images/brochure/2.webp" target="_blank" rel="noopener"><img src="images/brochure/2.webp" width="1080" height="2295" loading="lazy" alt="শেয়ারহোল্ডার: ২ লক্ষ টাকা, বছরে ২ রাত ৩ দিন ফ্রি, থাকায় ৪০% ও রেস্টুরেন্টে ৩০% ছাড়"></a><a href="images/brochure/3.webp" target="_blank" rel="noopener"><img src="images/brochure/3.webp" width="1080" height="2295" loading="lazy" alt="পরিচালক: ৩ লক্ষ টাকা, বছরে ৩ রাত ৪ দিন ফ্রি, থাকায় ৫০% ও রেস্টুরেন্টে ৩০% ছাড়"></a><a href="images/brochure/4.webp" target="_blank" rel="noopener"><img src="images/brochure/4.webp" width="1080" height="2295" loading="lazy" alt="আজ গেলেই যা উপভোগ করবেন: সুইমিং পুল, ফুলের বাগান, পুকুর ও নৌকা, সবুজ মাঠ"></a><a href="images/brochure/5.webp" target="_blank" rel="noopener"><img src="images/brochure/5.webp" width="1080" height="2295" loading="lazy" alt="৬.৫০ বিঘা, ৩৫৫ সদস্য, ৭ তলা নতুন ভবন, আর শেয়ার নেওয়ার ৪ ধাপ"></a><a href="images/brochure/6.webp" target="_blank" rel="noopener"><img src="images/brochure/6.webp" width="1080" height="2295" loading="lazy" alt="যোগাযোগের নম্বর, ঠিকানা ও শিশু পার্কের নকশা"></a></div>
+<div class="tools"><button class="arr" id="oprev" type="button" aria-label="আগের পাতা"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span class="cnt" id="ocnt"></span><button class="arr" id="onext" type="button" aria-label="পরের পাতা"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<a class="btn" href="tel:+8801709987533" data-en="Call us">ফোন করুন</a><a class="btn alt" id="omore" href="#share" data-en="Details">বিস্তারিত</a></div></dialog>
 </section>
 
 <style>
@@ -330,7 +326,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 </style>
 <section class="book" id="book"><div class="wrap">
 <div><h2 data-en="Tell us your date">তারিখটা জানান</h2>
-<a class="tel" href="tel:+8801875310325">01875-310325</a>
+<a class="tel" href="tel:+8801709987533">01709-987533</a>
 <p data-en="Calling is the quickest way. Or fill in the form and it writes the message for you to send.">ফোন করলে সবচেয়ে তাড়াতাড়ি হবে। অথবা ফরম পূরণ করুন, পাঠানোর মতো বার্তা তৈরি হয়ে যাবে।</p>
 <div class="faq">
 <details><summary data-en="How much does it cost?">খরচ কত?</summary><p data-en="Rates are given on request, because they change with the season and Eid. Share your date and group size to get a quote.">মৌসুম ও ঈদে ভাড়া বদলায়, তাই চাহিদা অনুযায়ী জানানো হয়। তারিখ আর কতজন আসবেন জানালে হিসাব পাবেন।</p></details>
@@ -357,7 +353,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 <svg class="jhalor" style="--c:#fff;background:var(--leaf)" aria-hidden="true"><rect width="100%" height="26" fill="url(#laceW)"/></svg>
 <footer><p class="wrap close" data-en="Come, let us build this project together, strengthen our bond and share in the country&#39;s progress.">আসুন সবাই মিলে প্রজেক্ট গড়ি, আমাদের বন্ধনকে সুদৃঢ় করি এবং দেশের অগ্রযাত্রায় শরীক হই।</p><div class="wrap">
 <div class="fl"><img src="images/logo.png" alt="Ambassador Resort and Agro PLC লোগো" loading="lazy"><div><h2>Ambassador Resort &amp; Agro PLC</h2><p data-en="Resort: Kathachura village, Pirojali Road, Hotapara, Gazipur">রিসোর্ট: কাথাচুড়া গ্রাম, পিরোজআলী রোড, হোতাপাড়া, গাজীপুর</p><p data-en="Dhaka office: Lucky Alliance, Block C, Bashundhara">ঢাকা অফিস: লাকি অ্যালায়েন্স, ব্লক সি, বসুন্ধরা</p><p data-en="RJSC registration C-209394/2026">RJSC নিবন্ধন <span style="white-space:nowrap">C-209394/2026</span></p></div></div>
-<div><h3 data-en="Contact">যোগাযোগ</h3><a href="tel:+8801875310325">+880 1875-310325</a><br><a href="mailto:ambassadorresort7@gmail.com">ambassadorresort7@gmail.com</a></div>
+<div><h3 data-en="Contact">যোগাযোগ</h3><a href="tel:+8801709987533">+880 1709-987533</a><br><a href="mailto:ambassadorresort7@gmail.com">ambassadorresort7@gmail.com</a></div>
 <div><h3 data-en="Facebook">ফেসবুক</h3><a href="https://www.facebook.com/p/Ambassador-Resort-Agro-Plc-61582209110507/" target="_blank" rel="noopener" data-en="Page">পেজ</a><br><a href="https://www.facebook.com/groups/776078512008429/" target="_blank" rel="noopener" data-en="Community group">কমিউনিটি গ্রুপ</a></div>
 </div></footer>
 <style>
@@ -370,11 +366,10 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 .stay .btn,.way .btn{width:100%}
 .mons{top:69px}
 .acts .btn{flex:1 1 auto}
-#offer{max-height:86svh}
 }
 </style>
 <nav class="bar" aria-label="দ্রুত বাটন">
-<a href="tel:+8801875310325"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a12 12 0 0 0 5.7 5.7L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-en="Call">ফোন</span></a>
+<a href="tel:+8801709987533"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a12 12 0 0 0 5.7 5.7L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-en="Call">ফোন</span></a>
 <a href="#way"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg><span data-en="Directions">পথ</span></a>
 <a href="#share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg><span data-en="Shares">শেয়ার</span></a>
 <a class="hot" href="#book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><span data-en="Book">বুকিং</span></a>
@@ -382,7 +377,7 @@ footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-top
 
 <script>
 {
-const TEL='+8801875310325',MAIL='ambassadorresort7@gmail.com';
+const TEL='+8801709987533',MAIL='ambassadorresort7@gmail.com';
 const $=i=>document.getElementById(i);
 let L='bn',T=0;
 const t=o=>o[L],num=s=>L==='bn'?String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]):String(s);
@@ -456,9 +451,9 @@ function draw(){
  const now=new Date().getMonth()+1,twelve=[...Array(12)].map((_,i)=>i+1);
  $('cal').innerHTML=`<div class="mons"><b>${L==='bn'?'মাস':'Month'}</b><div class="mbar">${twelve.map(m=>`<span class="${m===now?'now':''}">${MON[L][m-1]}</span>`).join('')}</div></div>`+
   CROPS.map(c=>`<div class="crop"><b>${t(c)}</b><div class="mbar" role="img" aria-label="${c.m.map(m=>MON[L][m-1]).join(', ')}" style="--k:${c.k}">${twelve.map(m=>`<i class="${c.m.includes(m)?'on':''}"></i>`).join('')}</div></div>`).join('');
- $('dist').innerHTML=`<div><b>${num('48.3')}</b><span>${L==='bn'?'কিমি মহাখালী থেকে, প্রায় ১ ঘণ্টা ৪৬ মিনিট। যানজটে সময় বেশি লাগতে পারে।':'km from Mohakhali, about 1 hr 46 min. Traffic can make it longer.'}</span></div><ol>${ROUTE[L].map(x=>`<li>${x}</li>`).join('')}</ol>`;
+ $('dist').innerHTML=`<div><b>${num('45')}</b><span>${L==='bn'?'কিমি মহাখালী থেকে। যানজট বুঝে সময় হাতে রাখুন।':'km from Mohakhali. Allow extra time for traffic.'}</span></div><ol>${ROUTE[L].map(x=>`<li>${x}</li>`).join('')}</ol>`;
  const i=L==='bn'?0:1;
- $('perks').innerHTML=PERKS.map(p=>`<li>${t(p)}</li>`).join('');$('operks').innerHTML=`<li>${i?'50% off every stay beyond that':'এর বাইরে প্রতিবার থাকলেই ৫০% ছাড়'}</li>`+$('perks').innerHTML;
+ $('perks').innerHTML=PERKS.map(p=>`<li>${t(p)}</li>`).join('');
  $('goals').innerHTML=GOALS.map(f=>`<li><b>${f[i]}</b>${f[2+i]}</li>`).join('');$('farm').innerHTML=FARM.map(f=>`<li><b>${f[i]}</b>${f[2+i]}</li>`).join('');
  $('status').innerHTML=STATUS.map(s=>`<li class="${s[0]?'':'go'}"><i>${s[0]?(i?'Done':'সম্পন্ন'):(i?'Ongoing':'চলমান')}</i>${s[1+i]}</li>`).join('');
  $('facts').innerHTML=FACTS.map(f=>`<div><b>${f[i]}</b>${f[2+i]}</div>`).join('');
@@ -501,8 +496,16 @@ $('form').onsubmit=e=>{e.preventDefault();
 $('edit').onclick=()=>{$('done').hidden=true;$('form').hidden=false};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent=L==='bn'?'কপি হয়েছে':'Copied'}catch{getSelection().selectAllChildren($('out'))}};
 // পপ-আপ: ৫ সেকেন্ড পর একবার আসে। ফরম লেখার সময় বা ছবি বড় করা থাকলে অপেক্ষা করে।
-const POPUP_DELAY=5000,seen=()=>{try{return sessionStorage.getItem('offer')}catch{return null}};
-const offer=()=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('big').open||$('nav').classList.contains('open')||!$('done').hidden)return setTimeout(offer,POPUP_DELAY);$('offer').showModal();try{sessionStorage.setItem('offer','1')}catch{}};
+const POPUP_DELAY=5000,seen=()=>{try{return sessionStorage.getItem('brochure')}catch{return null}};
+const per=()=>phone.matches?1:3,pg=$('pages');
+const page=()=>{const a=pg.children[1].offsetLeft-pg.children[0].offsetLeft;return Math.round(pg.scrollLeft/a)};
+function count(){const k=page(),n=per();$('ocnt').textContent=n===1?num(`${k+1}/6`):num(`${Math.floor(k/3)+1}/2`);$('oprev').disabled=k<=0;$('onext').disabled=k>=6-n}
+const turn=d=>pg.children[Math.max(0,Math.min(6-per(),page()+d*per()))].scrollIntoView({behavior:still.matches?'auto':'smooth',block:'nearest',inline:phone.matches?'center':'start'});
+function openBro(){$('offer').showModal();pg.scrollTo({left:0,behavior:'instant'});count()}
+$('oprev').onclick=()=>turn(-1);$('onext').onclick=()=>turn(1);$('obro').onclick=openBro;pg.onscroll=count;
+$('offer').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}};
+if(!seen())setTimeout(()=>{for(let i=1;i<=(phone.matches?2:3);i++)new Image().src=`images/brochure/${i}.webp`},2500);
+const offer=()=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('big').open||$('nav').classList.contains('open')||!$('done').hidden)return setTimeout(offer,POPUP_DELAY);openBro();try{sessionStorage.setItem('brochure','1')}catch{}};
 if(!seen())setTimeout(offer,POPUP_DELAY);
 $('ox').onclick=$('omore').onclick=()=>$('offer').close();
 $('offer').onclick=e=>{if(e.target===$('offer'))$('offer').close()};

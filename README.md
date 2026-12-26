@@ -2,7 +2,7 @@
 
 Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in Bangla and English, with no build step.
 
-**Status: draft (v1.4.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
+**Status: draft (v1.5.0).** The page shows a draft notice and is hidden from search engines until the resort approves it.
 
 ## Files
 
@@ -14,8 +14,8 @@ Website for Ambassador Resort & Agro PLC, Hotapara, Gazipur. One static page in 
 - **Photo:** replace the file in `images/` and keep the same name.
 - **Home slides:** edit the `SLIDES` list in `index.html`. Each photo needs a full copy in `images/` and one about 1000 px wide in `images/hero/`.
 - **Text:** the Bangla text is in the HTML. The English version sits beside it in `data-en`.
-- **Phone and email:** search for `01875` and `ambassadorresort7` in `index.html`.
-- **Share popup:** it opens once per visit after 5 seconds. Change `POPUP_DELAY` in `index.html`, or replace `images/leaflet.jpg`.
+- **Phone and email:** search for `01709` and `ambassadorresort7` in `index.html`.
+- **Share popup:** it opens once per visit after 5 seconds. Change `POPUP_DELAY` in `index.html`, or replace the six pages in `images/brochure/` (1080 x 2295 px).
 
 ## Before the official launch
 
